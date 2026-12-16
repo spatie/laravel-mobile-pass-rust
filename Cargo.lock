@@ -3306,7 +3306,7 @@ name = "spatie-laravel-mobile-pass"
 version = "0.1.0"
 dependencies = [
  "async-trait",
- "base64 0.22.1",
+ "base64 0.23.1",
  "chrono",
  "hmac 0.12.1",
  "laravel-rust",
