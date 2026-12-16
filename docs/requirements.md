@@ -3,7 +3,7 @@ title: Requirements
 weight: 3
 ---
 
-This package needs Rust 1.99+ and Laravel Rust 0.3.
+This package needs Rust 1.99+ and Laravel Rust 0.3 or newer, below 1.0.
 
 Apple pass signing uses OpenSSL. On Linux and macOS, install OpenSSL and its development headers before compiling the package. Windows builds compile the bundled OpenSSL source and need Perl and the MSVC C build tools. ZIP support is included through the Rust `zip` crate.
 
