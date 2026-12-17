@@ -11,10 +11,10 @@ cargo add spatie-laravel-mobile-pass@~0.1.0
 
 For a local checkout, use `cargo add spatie-laravel-mobile-pass --path ../laravel-mobile-pass-rust`.
 
-Your application needs Laravel Rust 0.3 with a database driver. For SQLite:
+Your application needs Laravel Rust 0.3 or newer, below 1.0, with a database driver. For SQLite:
 
 ```bash
-cargo add laravel-rust@0.3 --rename laravel --no-default-features --features database-sqlite
+cargo add laravel-rust --rename laravel --no-default-features --features database-sqlite
 ```
 
 Register the package provider in your application:

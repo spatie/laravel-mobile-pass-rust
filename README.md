@@ -30,7 +30,7 @@ We appreciate you sending us a postcard from your hometown, mentioning which of 
 
 ## Documentation
 
-The [documentation](https://spatie.be/docs/laravel-mobile-pass-rust) covers installation, credentials, and generating passes with Rust 1.99+ and Laravel Rust 0.3.
+The [documentation](https://spatie.be/docs/laravel-mobile-pass-rust) covers installation, credentials, and generating passes with Rust 1.99+ and Laravel Rust 0.3 or newer, below 1.0.
 
 Install the package with Cargo:
 
