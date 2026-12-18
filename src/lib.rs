@@ -20,8 +20,8 @@ pub use store::{DatabaseStore, NewPass, PassStore};
 pub use wallet::{save_apple, save_google};
 
 /// Register the package's defaults and service with the application.
-pub fn service_provider() -> Package {
-    Package::new("mobile-pass")
+pub fn service_provider() -> Package<Config> {
+    Package::<Config>::new("mobile-pass")
         .config(|config, env| {
             config.discover(env!("CARGO_CRATE_NAME"), env);
         })

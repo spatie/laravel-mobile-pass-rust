@@ -2,6 +2,11 @@
 
 All notable changes to `spatie-laravel-mobile-pass` will be documented in this file.
 
+## 0.1.2 - 2026-12-18
+
+- Require Package Tools 0.1.10 so nested providers retain Mobile Pass alongside other packages.
+- `service_provider()` now returns `Package<Config>`; migration opt-outs remain available.
+
 ## 0.1.1 - 2026-12-16
 
 - Support Laravel Rust 0.4. Laravel Rust 0.3 keeps working.

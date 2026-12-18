@@ -1,6 +1,6 @@
 [package]
 name = "spatie-laravel-mobile-pass"
-version = "0.1.1"
+version = "0.1.2"
 edition = "2024"
 rust-version = "1.99"
 authors = ["Freek Van der Herten <freek@spatie.be>"]
@@ -21,7 +21,7 @@ features = ["laravel/database-sqlite"]
 
 [dependencies]
 laravel = { package = "laravel-rust", version = ">=0.3, <1", default-features = false, features = ["database"] }
-spatie-laravel-package-tools = { version = "0.1.9", features = ["database"] }
+spatie-laravel-package-tools = { version = "0.1.10", features = ["database"] }
 serde = { version = "1", features = ["derive"] }
 serde_json = "1"
 thiserror = "2"
