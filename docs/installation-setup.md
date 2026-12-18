@@ -30,6 +30,8 @@ let app = Application::configure()
     .create();
 ```
 
+Version 0.1.2 requires Package Tools 0.1.10. The provider returns `Package<spatie_mobile_pass::Config>` so Laravel Rust 0.4 retains it alongside other nested packages. Update explicit `Package` type annotations to include that marker; `.without_migrations()` remains available.
+
 ## Getting credentials from Apple and Google
 
 Each platform wants its own credentials before you can issue passes. Follow the walkthrough for whichever platforms you plan to support:
